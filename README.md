@@ -1,15 +1,15 @@
-<h1 align="center">Codex 安装与导入助手</h1>
+<h1 align="center">Codex 一键安装与账号导入助手</h1>
 
 <p align="center"><strong>Windows 10 / 11</strong>　·　单文件运行　·　中文界面　·　v2.0.0</p>
 
 <p align="center">
-  <a href="https://github.com/nguyetlz8agieng8133-debug/codex-importer-windows/releases/latest">下载最新版</a>　·　
+  <a href="https://github.com/nguyetlz8agieng8133-debug/Codex-AnZhuang-ZhuShou/releases/latest">下载最新版</a>　·　
   <a href="#界面预览">界面预览</a>　·　
   <a href="#常见问题">常见问题</a>　·　
   <a href="#从源码构建">从源码构建</a>
 </p>
 
-换一台 Windows 电脑时，用一个窗口完成三件事：从微软商店安装含 Codex 的桌面应用、导入本人已有的登录文件、检查本机识别到的账号。
+换到新电脑后，你可以在同一个窗口里从微软商店安装含 Codex 的桌面应用，导入本人的登录文件，再核对本机识别到的账号。
 
 助手会显示文件将保存在哪里。你可以先检查格式，再决定是否写入。已有登录文件时，确认替换后会在原目录保留备份。
 
@@ -18,13 +18,13 @@
 
 ## 下载与运行
 
-打开 [Releases](https://github.com/nguyetlz8agieng8133-debug/codex-importer-windows/releases/latest)，在最新版的 **Assets** 中选择一个文件。
+只想使用助手，直接下载下方的 **免安装单文件版** 即可。也可以到[版本发布页](https://github.com/nguyetlz8agieng8133-debug/Codex-AnZhuang-ZhuShou/releases/latest)查看全部附件。
 
-| 文件 | 适合谁 |
+| 点击下载 | 下载内容 |
 | --- | --- |
-| [`CodexImporter.exe`](https://github.com/nguyetlz8agieng8133-debug/codex-importer-windows/releases/download/v2.0.0/CodexImporter.exe) | 只想使用助手的用户。下载后双击运行 |
-| [`CodexImporter-Windows.zip`](https://github.com/nguyetlz8agieng8133-debug/codex-importer-windows/releases/download/v2.0.0/CodexImporter-Windows.zip) | 需要中文说明、程序和配套源码的用户。先解压再运行 |
-| [`SHA256SUMS.txt`](https://github.com/nguyetlz8agieng8133-debug/codex-importer-windows/releases/download/v2.0.0/SHA256SUMS.txt) | 希望核对下载文件完整性的用户 |
+| [免安装单文件版（EXE）](https://github.com/nguyetlz8agieng8133-debug/Codex-AnZhuang-ZhuShou/releases/download/v2.0.0/CodexImporter.exe) | 双击 `CodexImporter.exe` 即可运行 |
+| [完整压缩包（ZIP）](https://github.com/nguyetlz8agieng8133-debug/Codex-AnZhuang-ZhuShou/releases/download/v2.0.0/CodexImporter-Windows.zip) | 包含助手、中文使用说明和配套源码 |
+| [文件校验值（SHA-256）](https://github.com/nguyetlz8agieng8133-debug/Codex-AnZhuang-ZhuShou/releases/download/v2.0.0/SHA256SUMS.txt) | 用于核对以上两个下载文件的完整性 |
 
 助手本身无需安装，依赖 Windows 的 .NET Framework。程序未签名，Windows 可能提示发布者未知。可以先审阅源码并自行编译。若从 GitHub 的 **Code → Download ZIP** 下载，拿到的是源码。
 
