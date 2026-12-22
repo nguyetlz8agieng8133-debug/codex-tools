@@ -1,0 +1,27 @@
+# Local credentials, backups and reports never belong in this project.
+.codex/
+*.json
+*.jsonl
+*.bak
+*.tmp
+*.log
+.env
+.env.*
+*.pfx
+*.pem
+*.key
+
+# Local build output, IDE files and release archives
+*.exe
+*.pdb
+*.dll
+*.zip
+*.user
+*.suo
+.vs/
+.vscode/
+bin/
+obj/
+artifacts/
+Thumbs.db
+Desktop.ini
