@@ -3,7 +3,7 @@
 <p align="center"><strong>Windows 10 / 11</strong>　·　单文件运行　·　中文界面　·　v2.0.0</p>
 
 <p align="center">
-  <a href="https://github.com/nguyetlz8agieng8133-debug/Codex-AnZhuang-ZhuShou/releases/latest">下载最新版</a>　·　
+  <a href="https://github.com/nguyetlz8agieng8133-debug/codex-tools/releases/latest">下载最新版</a>　·　
   <a href="#界面预览">界面预览</a>　·　
   <a href="#常见问题">常见问题</a>　·　
   <a href="#从源码构建">从源码构建</a>
@@ -18,13 +18,13 @@
 
 ## 下载与运行
 
-只想使用助手，直接下载下方的 **免安装单文件版** 即可。也可以到[版本发布页](https://github.com/nguyetlz8agieng8133-debug/Codex-AnZhuang-ZhuShou/releases/latest)查看全部附件。
+只想使用助手，直接下载下方的 **免安装单文件版** 即可。也可以到[版本发布页](https://github.com/nguyetlz8agieng8133-debug/codex-tools/releases/latest)查看全部附件。
 
 | 点击下载 | 下载内容 |
 | --- | --- |
-| [免安装单文件版（EXE）](https://github.com/nguyetlz8agieng8133-debug/Codex-AnZhuang-ZhuShou/releases/download/v2.0.0/CodexImporter.exe) | 双击 `CodexImporter.exe` 即可运行 |
-| [完整压缩包（ZIP）](https://github.com/nguyetlz8agieng8133-debug/Codex-AnZhuang-ZhuShou/releases/download/v2.0.0/CodexImporter-Windows.zip) | 包含助手、中文使用说明和配套源码 |
-| [文件校验值（SHA-256）](https://github.com/nguyetlz8agieng8133-debug/Codex-AnZhuang-ZhuShou/releases/download/v2.0.0/SHA256SUMS.txt) | 用于核对以上两个下载文件的完整性 |
+| [免安装单文件版（EXE）](https://github.com/nguyetlz8agieng8133-debug/codex-tools/releases/download/v2.0.0/CodexImporter.exe) | 双击 `CodexImporter.exe` 即可运行 |
+| [完整压缩包（ZIP）](https://github.com/nguyetlz8agieng8133-debug/codex-tools/releases/download/v2.0.0/CodexImporter-Windows.zip) | 包含助手、中文使用说明和配套源码 |
+| [文件校验值（SHA-256）](https://github.com/nguyetlz8agieng8133-debug/codex-tools/releases/download/v2.0.0/SHA256SUMS.txt) | 用于核对以上两个下载文件的完整性 |
 
 助手本身无需安装，依赖 Windows 的 .NET Framework。程序未签名，Windows 可能提示发布者未知。可以先审阅源码并自行编译。若从 GitHub 的 **Code → Download ZIP** 下载，拿到的是源码。
 
